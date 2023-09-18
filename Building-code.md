@@ -69,7 +69,7 @@ Open the fetched repository in vscode and configure CMake:
 
 for building the code run the following script in terminal:
 ```sh
-mkdir build && cd /build
+mkdir build && cd build
 cmake ..
 cmake --buld . -j6 --
 ```
