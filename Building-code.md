@@ -50,6 +50,12 @@ And now let's move to building
 
 ## VSCode
 
+First of all I recommend to install these extensions:
+* C/C++ Extension Pack
+* CMake Tools
+* CMake
+* Python
+
 Open the fetched repository in vscode and configure CMake: 
 1. press ctrl+shift+p and write CMake:
 
