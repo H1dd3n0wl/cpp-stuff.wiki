@@ -71,5 +71,5 @@ for building the code run the following script in terminal:
 ```sh
 mkdir build && cd ./build
 cmake ..
-cmake --buld .
+cmake --build . -j6
 ```
