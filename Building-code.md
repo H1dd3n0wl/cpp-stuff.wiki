@@ -48,7 +48,7 @@ Can be any, I use 3.10
 
 And now let's move to building
 
-## VSCode
+# VSCode
 
 First of all I recommend to install these extensions:
 * C/C++ Extension Pack
@@ -64,3 +64,12 @@ Open the fetched repository in vscode and configure CMake:
 2. After that select a kit for it from your list.
 
 3. After that you can simply click the "build" button. 
+
+# Every other IDE
+
+for building the code run the following script in terminal:
+```sh
+mkdir build && cd /build
+cmake ..
+cmake --buld . -j6 --
+```
