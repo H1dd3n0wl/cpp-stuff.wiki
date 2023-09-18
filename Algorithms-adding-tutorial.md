@@ -88,3 +88,7 @@ And provide the name of the algorithm:
 ![Screenshot_20230918_194823](https://github.com/H1dd3n0wl/cpp-stuff/assets/68597149/31206a34-f9d6-4c42-bce9-cb438c58bcab)
 
 </details>
+
+After you add the algorithm new test will be added to the ctest system, so if you use vscode you need to refresh the tests at the *Testing* tab or it won't appear when you'll try to run tests:
+
+![Screenshot_20230918_201214](https://github.com/H1dd3n0wl/cpp-stuff/assets/68597149/9ec39657-5da5-42df-b919-530414d097b4)
